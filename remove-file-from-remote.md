@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/9701238/git-how-delete-file-from-remote-repositor
