@@ -1,10 +1,10 @@
 Welcome to the flask_tutorial wiki!
 
 
-echo "# flask_tutorial" >> README.md 
-git init 
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/yaminikonka/flask_tutorial.git
-git push -u origin main
+echo "# flask_tutorial" >> README.md  <br>
+git init <br>
+git add README.md <br>
+git commit -m "first commit"  <br>
+git branch -M main  <br>
+git remote add origin https://github.com/yaminikonka/flask_tutorial.git  <br>
+git push -u origin main  <br>
